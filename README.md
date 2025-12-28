@@ -1,6 +1,6 @@
 # Awesome-GitHub-Repositories
 
-_(Curated by [@AvinashSingh_20](https://x.com/AvinashSingh_20/))_
+_(Curated by [@SanketRathod](https://www.linkedin.com/in/sanketrathod757/))_
 
 <p align="center">
   <a href="https://github.com/sponsors/sanketrathod07">
@@ -216,6 +216,6 @@ We love contributions! Here's how to help keep this list awesome:
 6. Place in the correct category (or create a new one if needed)
 7. Open a Pull Request with a clear title like "Add: Cool New Repo for Kubernetes"
 
-**Thank you** to [@AvinashSingh_20](https://x.com/AvinashSingh_20) for starting this incredible thread and to everyone who contributes!
+**Thank you** to [@SanketRathod](https://www.linkedin.com/in/sanketrathod757/) for starting this incredible thread and to everyone who contributes!
 
 Made with ❤️ by the open-source community

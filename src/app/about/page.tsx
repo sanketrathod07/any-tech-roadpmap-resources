@@ -39,7 +39,7 @@ export default function AboutPage() {
         <GlassCard className="space-y-3 bg-white/5">
           <h2 className="text-xl font-semibold text-white">Credits</h2>
           <p className="text-slate-300">
-            Maintained by the community, inspired by the original curation by @AvinashSingh_20. Contributions and feedback are always welcome.
+            Maintained by the community, inspired by the original curation by @SanketRathod. Contributions and feedback are always welcome.
           </p>
         </GlassCard>
 
@@ -49,11 +49,11 @@ export default function AboutPage() {
             Connect with the curator and follow updates on X (Twitter).
           </p>
           <Link
-            href="https://x.com/AvinashSingh_20"
+            href="https://www.linkedin.com/in/sanketrathod757"
             target="_blank"
             className="inline-flex items-center gap-2 text-sm font-semibold text-indigo-200 hover:text-white"
           >
-            Visit @AvinashSingh_20
+            Visit @SanketRathod
             <span className="text-lg">→</span>
           </Link>
         </GlassCard>

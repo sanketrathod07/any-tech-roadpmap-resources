@@ -28,7 +28,7 @@ export const defaultMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    site: "@AvinashSingh_20",
+    site: "@SanketRathod",
     title: "Awesome GitHub Repositories",
     description:
       "Curated GitHub repositories with filters, categories, and beautiful UI for developers.",

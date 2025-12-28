@@ -51,7 +51,7 @@ export function Footer() {
           </Link>
           <div className="flex items-center gap-3 text-slate-200">
             <SocialLink href="https://github.com/avinash201199" icon={<Github className="h-5 w-5" />} label="GitHub" />
-            <SocialLink href="https://x.com/AvinashSingh_20" icon={<Twitter className="h-5 w-5" />} label="Twitter" />
+            <SocialLink href="https://www.linkedin.com/in/sanketrathod757/" icon={<Twitter className="h-5 w-5" />} label="Twitter" />
             <SocialLink href="https://www.linkedin.com/in/avinash-singh-bb0b8a371/" icon={<Linkedin className="h-5 w-5" />} label="LinkedIn" />
           </div>
         </div>
